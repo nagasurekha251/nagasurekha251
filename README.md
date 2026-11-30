@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 Currently focused on mastering DSA & building Python-based Data & AI projects.<br><br>👯 Open to collaborating on Data Engineering, AI applications & impactful open-source work.<br><br>🤝 Looking to connect with developers building scalable, real-world systems.<br><br>🌱 Learning in public: Data Engineering, SQL, and Applied AI.<br><br>💬 Ask me about Python, Algorithms, Tableau Dashboards & AI workflows.<br><br>⚡ Fun fact: I love turning complex problems into clean, short code
+🔭 Currently focused on mastering DSA & building Python-based Data & AI projects.<br> Open to collaborating on Data Engineering, AI applications & impactful open-source work.<br> Looking to connect with developers building scalable, real-world systems.<br> Learning in public: Data Engineering, SQL, and Applied AI.<br> Ask me about Python, Algorithms, Tableau Dashboards & AI workflows.<br>I love turning complex problems into clean, short code
 
 
 ## 🌐 Socials:
